@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node -e \"console.error('Error: intentional build failure for an Aegis end-to-end check'); process.exit(1)\""
+    "build": "node -e \"console.log('built')\""
+  },
+  "dependencies": {
+    "aegis-e2e-this-package-does-not-exist": "1.0.0"
   }
 }
